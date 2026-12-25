@@ -144,4 +144,18 @@ export const CollectionsData: Collection[] = [
         },
         category: "analysis",
     },
+    {
+        slug: "yorutsumugi-project",
+        title: "「よるつむぎ」プロジェクト",
+        description: [
+            "生歌を軸にした、新しい音楽プロジェクトです！",
+            "プロジェクトに関する質問について、MIMIさんが[Xのポスト](https://x.com/mimi_3mi/status/2136050912020119673)で公開しています。",
+        ].join("\n"),
+        searchParams: [
+            {
+                filter: { comment: "「よるつむぎ」プロジェクト" },
+            },
+        ],
+        category: "profile",
+    },
 ] as const;
