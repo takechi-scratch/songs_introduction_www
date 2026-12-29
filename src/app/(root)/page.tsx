@@ -95,7 +95,7 @@ export default async function HomePage() {
                         >
                             MIMI
                         </Anchor>
-                        」さんが公開しているすべての曲を聴けるサイトです。
+                        」さんがYouTubeで公開しているすべての曲をまとめた、非公式のサイトです。
                         <br />
                         曲の分析データをもとにしたおすすめ機能も充実。
                         <br />
@@ -124,7 +124,7 @@ export default async function HomePage() {
                         MIMIさんの「全曲」を紹介。
                     </Title>
                     <Text>
-                        YouTubeで視聴できる150曲以上の曲を、すべて掲載しています。提供曲を探し回る必要はありません。
+                        YouTubeで視聴できる150曲以上の曲をすべて掲載！提供曲を探し回る必要はありません。
                     </Text>
                     <Text>
                         また、曲のタイトルはもちろん、ボーカルや曲のキーなど、さまざまな条件から検索できます。
@@ -143,8 +143,8 @@ export default async function HomePage() {
                         「似ている曲」から好きな曲を発見。
                     </Title>
                     <Text>
-                        掲載しているすべての曲には、手作業で作成した分析データがついています。
-                        このデータをもとに、その曲に「似ている曲」を確認できます。
+                        掲載している曲すべてに、手作業で作成した分析データがついています。
+                        このデータをもとにして、その曲に「似ている曲」がわかります。
                     </Text>
                     <Text>似ている曲をたどっていけば、新しいお気に入りの曲に出会えるかも。</Text>
                 </GridCol>
@@ -164,7 +164,7 @@ export default async function HomePage() {
                     <FadeInUp
                         title="曲一覧"
                         description={
-                            "すべての曲を確認・検索できます。\nまた、検索した曲でルーレットを回したり、YouTubeの再生リストを作ったりもできます！"
+                            "すべての曲を確認・検索できます。\nまた、ルーレットでランダムに曲を選んだり、YouTubeの再生リストを作ったりできます！"
                         }
                         icon={<IconPlaylist size={40} color="#fd7e14" />}
                         backgroundColor="#fd7e14"
@@ -175,7 +175,7 @@ export default async function HomePage() {
                     <FadeInUp
                         title="コレクション"
                         description={
-                            "コード進行やボーカル、ジャンルなど、さまざまなテーマでまとめたコレクションが見られます！"
+                            "コード進行やボーカル、ジャンルなど、テーマごとに曲をまとめています！"
                         }
                         icon={<IconBookmarks size={40} color="#fa5252" />}
                         backgroundColor="#fa5252"
@@ -222,7 +222,7 @@ export default async function HomePage() {
                 <FadeInUp
                     title="分析に生成AIは使用しません"
                     description={
-                        "分析データは全て製作者が手作業で作成したものです。また、楽曲の分析データをAIの入力として与えることもないよう注意しています。\nただし、サイトのコーディングには一部生成AIを使用することがあります。"
+                        "分析データは全て製作者が手作業で作成したものです。また、楽曲の分析データをAIの入力として与えることもないよう注意しています。\nただし、サイトのコーディングには一部生成AIを使用しています。"
                     }
                     icon={<IconRobotOff size={40} color="#1c7ed6" />}
                 />
